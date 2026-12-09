@@ -1,0 +1,19 @@
+# Python and local environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Notebook-generated data and caches
+sample_data/
+.cache/
+_ml_repo/
+
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
