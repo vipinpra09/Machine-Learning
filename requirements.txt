@@ -1,0 +1,11 @@
+beautifulsoup4
+jupyter
+lxml
+matplotlib
+numpy
+openpyxl
+pandas
+plotly
+requests
+seaborn
+sqlalchemy
