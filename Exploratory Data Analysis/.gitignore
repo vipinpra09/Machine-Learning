@@ -1,0 +1,6 @@
+# Generated runtime files only
+sample_data/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
