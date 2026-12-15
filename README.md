@@ -10,6 +10,7 @@ A structured collection of Python and machine-learning study notebooks, examples
 4. `04-pandas/` — Series, DataFrames, filtering, transformation, and practice analyses.
 5. `05-matplotlib/` — Matplotlib charts, styling, subplots, and practice exercises.
 6. `06-seaborn/` — Statistical visualizations with Seaborn.
+7. `07-exploratory-data-analysis/` — Descriptive statistics, distributions, univariate/bivariate/multivariate analysis, outlier detection, and an end-to-end EDA project.
 
 Start with `01-python-basics/`, then continue through the numbered folders. Each folder keeps related notebooks and scripts together.
 

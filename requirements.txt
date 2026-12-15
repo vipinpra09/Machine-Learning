@@ -7,5 +7,7 @@ openpyxl
 pandas
 plotly
 requests
+scikit-learn
+scipy
 seaborn
 sqlalchemy
